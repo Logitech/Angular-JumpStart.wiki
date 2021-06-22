@@ -1,1 +1,0 @@
-This wiki is created By Swapnil_Kothawade for POC Purpose only
